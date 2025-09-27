@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Drawing Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SVG Drawing Tool</h1>
+
+        <div class="tool-options">
+            <label for="colorPicker">Color: </label>
+            <input type="color" id="colorPicker" value="#007bff">
+
+            <label for="strokeWidth">Width: </label>
+            <input type="number" id="strokeWidth" value="2" min="1" max="20" style="width:50px;">
+
+            <button id="eraserBtn">Eraser</button>
+            <button id="clearBtn">Clear All</button>
+        </div>
+
+        <svg class="drawing-canvas" id="drawingCanvas"></svg>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

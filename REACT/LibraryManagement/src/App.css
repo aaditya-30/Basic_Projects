@@ -1,0 +1,149 @@
+/* App.css */
+
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+/* Library Container */
+.library {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.library:hover {
+  transform: translateY(-3px);
+}
+
+/* Heading */
+.library h2 {
+  color: #4a4a4a;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* Search Input */
+.library input[type="text"] {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.library input[type="text"]:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 8px rgba(108, 92, 231, 0.3);
+}
+
+/* Book Form */
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.book-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #d1d5db;
+  transition: border-color 0.2s;
+}
+
+.book-form input:focus {
+  border-color: #00b894;
+  outline: none;
+}
+
+.book-form button {
+  padding: 10px 15px;
+  background-color: #6c5ce7;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.book-form button:hover {
+  background-color: #341f97;
+  transform: translateY(-2px);
+}
+
+/* Book List */
+.book-list {
+  list-style: none;
+}
+
+.book-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f1f2f6;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.book-list li:hover {
+  background-color: #dfe6e9;
+  transform: translateX(2px);
+}
+
+.book-list button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.book-list button:hover {
+  background-color: #c23616;
+  transform: translateY(-1px);
+}
+
+/* No books message */
+.book-list li:last-child {
+  justify-content: center;
+  font-style: italic;
+  color: #636e72;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .library {
+    padding: 20px;
+  }
+
+  .library h2 {
+    font-size: 1.5rem;
+  }
+}

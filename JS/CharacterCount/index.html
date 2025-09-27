@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Character Counter</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --border:#bbb; --text:#111; --muted:#555; }
+    body { font-family: system-ui, Arial, sans-serif; margin: 24px; color: var(--text); }
+    .box { border: 2px solid var(--border); padding: 18px; margin-bottom: 28px; }
+    h2 { margin: 0 0 12px; }
+    textarea {
+      width: 100%; min-height: 120px; resize: vertical;
+      padding: 12px; font-size: 16px; box-sizing: border-box;
+    }
+    .counter { margin-top: 10px; font-weight: 700; }
+    .counter .num { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Live Character Counter</h2>
+    <textarea id="ta1" placeholder="Start typing..."></textarea>
+    <div class="counter">Characters: <span id="c1" class="num">0</span></div>
+  </div>
+
+
+  <script>
+    function attachCounter(textareaId, counterId) {
+      const ta = document.getElementById(textareaId);
+      const out = document.getElementById(counterId);
+      const update = () => { out.textContent = ta.value.length; };
+      ta.addEventListener('input', update); // fires on type, delete, paste, cut
+      update(); // initialize
+    }
+    attachCounter('ta1', 'c1');
+
+  </script>
+</body>
+</html>
